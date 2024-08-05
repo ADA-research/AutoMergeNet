@@ -1,0 +1,11 @@
+DATA:
+  DATASET: xch4_orbit
+EXP:
+  NAME: full
+  SAVEDIR: 7_full_methane
+  TEST: false
+  TEST_VAL_WEEK: false
+  TRAIN: true
+MODEL:
+  MAX_MERGE_DEPTH: None
+  NAME: None

@@ -1,0 +1,18 @@
+DATA:
+  DATASET: xch4_orbit
+  BATCH_SIZE: 32
+EXP:
+  NAME: auxiliary_classifier
+  SAVEDIR: 13_stacked_pipeline
+  TEST: true
+  TEST_VAL_WEEK: false
+  TRAIN: true
+
+TRAIN:
+  LR: 0.0001
+  EPOCHS: 100
+MODEL:
+  MAX_MERGE_DEPTH: None
+  NAME: auxiliary_classifier
+MODEL_PATH: 13_stacked_pipeline/auxiliary_classifier/model.pt
+SAVE_MODEL: True

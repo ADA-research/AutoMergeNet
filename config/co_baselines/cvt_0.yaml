@@ -1,0 +1,13 @@
+DATA:
+  DATASET: co
+  NUM_CHANNELS: [1,1,1,1,1,1,1,1,1,1]
+  LOSS_WEIGHTS: [1,0.28]
+EXP:
+  NAME: cvt_0
+  SAVEDIR: full_co_baselines
+  TEST: false
+  TEST_VAL_WEEK: false
+  TRAIN: true
+MODEL:
+  MERGE_DEPTH: 0
+  NAME: cvt

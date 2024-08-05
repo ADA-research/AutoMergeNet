@@ -1,1 +1,22 @@
 # AutoMergeNet
+
+This repository accompanies the paper AutoMergeNet: Reducing False Positives in Satellite Data Using Automated Image Data Fusion.
+
+> [Note!]
+> The code for re-creating the Carbon monoxide plumes dataset will be made available in a separate repository, found [here]().
+
+The code is structured as follows:
+- The `automergenet` folder contains a pip-installable package with code for:
+    - Training
+    - Model architectures
+    - Data loading (for carbon monoxide and methane)
+    - Experiment utility
+- The `config` folder contains configuration files for the experiments
+- The `scripts` folder contains scripts for:
+    - Running the main experiments described in the paper:
+        - Running and evaluating NAS (`nas_search.py`)
+        - Running and evaluation the baselines (`start_hpo.py`)
+        - Preparing/preprocessing methane data (`create_methane_dataset.py`). 
+        - Calculating summary statistics after a set of runs has completed (e.g., multiple runs of the same experiment) (`calculate_summary_stats.py`)
+        
+This project runs with an MIT license. Please see the LICENSE file for more details.

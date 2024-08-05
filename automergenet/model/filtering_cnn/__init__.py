@@ -1,0 +1,1 @@
+from .auxiliary_classifier import FilteringCNN

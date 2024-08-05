@@ -1,0 +1,13 @@
+DATA:
+  DATASET: co
+  NUM_CHANNELS: [1,1,1,1,1,1,1,1,1,1]
+  LOSS_WEIGHTS: [1,0.28]
+EXP:
+  NAME: full
+  SAVEDIR: full_co
+  TEST: false
+  TEST_VAL_WEEK: false
+  TRAIN: true
+MODEL:
+  MAX_MERGE_DEPTH: None
+  NAME: None

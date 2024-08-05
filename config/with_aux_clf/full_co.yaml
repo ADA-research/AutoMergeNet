@@ -1,0 +1,13 @@
+DATA:
+  DATASET: co
+  UIDS_PATH: 13_stacked_pipeline/auxiliary_classifier/uids_3_filtered.txt
+EXP:
+  NAME: full
+  SAVEDIR: 13_stacked_pipeline
+  TEST: false
+  TEST_VAL_WEEK: false
+  TRAIN: true
+MODEL:
+  MAX_MERGE_DEPTH: None
+  NAME: None
+# MODEL_PATH: 13_stacked_pipeline/auxiliary_classifier/model.pt
