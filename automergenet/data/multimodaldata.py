@@ -4,11 +4,7 @@ from torch.utils.data import Dataset
 import torch.nn.functional as F
 from typing import Tuple
 import numpy as np
-import configparser
 import os
-config=configparser.ConfigParser()
-current_dir = os.path.dirname(os.path.abspath(__file__))
-config.read(os.path.join(current_dir,"../../config.ini"))
 
 
 class MultiModalData(Dataset):
@@ -16,7 +12,7 @@ class MultiModalData(Dataset):
 
     def __init__(
         self,
-        annotations_file: str = f"/{config['DEFAULT']['DataDir']}/multi_modal_data/annotations_manual_split.csv",
+        annotations_file: str = f"data/multi_modal_data/annotations_manual_split.csv",
         uids=[],
         channels=[0,3,4,5,6,10,12,19,31,32,33],
         transform=None,
@@ -40,7 +36,7 @@ class MultiModalData(Dataset):
     
         self.annotations_file=annotations_file
 
-        self.img_labels = pd.read_csv(os.path.join(config['DEFAULT']['DataDir'],annotations_file)).sample(frac=1, random_state=42)
+        self.img_labels = pd.read_csv(os.path.join("data",annotations_file)).sample(frac=1, random_state=42)
         if len(uids)>0:
             self.img_labels=self.img_labels[self.img_labels["id"].isin(uids)].reset_index(drop=True)
 
