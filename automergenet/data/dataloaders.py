@@ -80,8 +80,8 @@ def get_multimodal_dataloaders(
     elif dataset == "co":
         if not stacking:
             channels=None
-        data = COPlumesData(channels=channels)
-        transformed_data = COPlumesData(transform=transform,channels=channels)
+        data = COPlumesData(channels=channels,folder=folder)
+        transformed_data = COPlumesData(transform=transform,channels=channels,folder=folder)
 
         return get_dataloaders(data, transformed_data, dataset_name="co",batch_size=batch_size, random_seed=random_seed, stacking=stacking,dataloader_shuffle=dataloader_shuffle)
     else:

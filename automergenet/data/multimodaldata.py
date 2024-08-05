@@ -16,7 +16,8 @@ class MultiModalData(Dataset):
         uids=[],
         channels=[0,3,4,5,6,10,12,19,31,32,33],
         transform=None,
-        folder="",
+        basedir="data/multi_modal_data/",
+        folder="images",
     ):
         """ 
         inputs:
@@ -24,11 +25,15 @@ class MultiModalData(Dataset):
             uids: List[str]  list of uids to use for training
             channels: List[int]  list of channels to use for training.
             transform: torchvision.transforms  transform to apply to images
+            basedir: str  path to the folder containing the data
+            folder: str  folder with images to use
         """
         # only used for orbit split
         self.train_ids=[]
         self.val_ids=[]
         self.test_ids=[]
+        self.basedir=basedir
+        self.folder=folder
 
         if not os.path.exists(folder):
             raise ValueError(f"Folder {folder} does not exist")
@@ -36,7 +41,7 @@ class MultiModalData(Dataset):
     
         self.annotations_file=annotations_file
 
-        self.img_labels = pd.read_csv(os.path.join("data",annotations_file)).sample(frac=1, random_state=42)
+        self.img_labels = pd.read_csv(os.path.join(annotations_file)).sample(frac=1, random_state=42)
         if len(uids)>0:
             self.img_labels=self.img_labels[self.img_labels["id"].isin(uids)].reset_index(drop=True)
 
@@ -62,7 +67,7 @@ class MultiModalData(Dataset):
     def __getitem__(self, idx: int) -> Tuple[torch.Tensor, int,str]:
         uid = self.img_labels.iloc[idx, 0]
 
-        img = torch.as_tensor(np.load(f"{self.folder}/{uid}.npy")[self.channels,:,:]).float()
+        img = torch.as_tensor(np.load(os.path.join(self.basedir,self.folder, f"{uid}.npy"))[self.channels,:,:]).float()
 
         label = self.img_labels.iloc[idx, 1]
 
