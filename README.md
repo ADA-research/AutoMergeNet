@@ -27,8 +27,8 @@ This project runs with an MIT license. Please see the LICENSE file for more deta
 ## Note on datasets
 
 The paths to the datasets are optional arguments in the Dataset class definitions that default to "data/<dataset_name>". The datasets are not included in this repository. The datasets used in the experiments are:
-- Carbon monoxide: (link to zenodo will be given)
-- Methane:(link to zenodo will be given)
+- Carbon monoxide: (link to zenodo will be given once published)
+- Methane:(link to zenodo will be given once publsihed)
 
 Update the paths in the Dataset class definitions to point to the correct location of the datasets on your machine.
 
