@@ -103,7 +103,7 @@ def hpo(
 
     ray.init(log_to_driver=False)
 
-    scheduler = ASHAScheduler(max_t=config.TRAIN.EPOCHS, grace_period=1)
+    scheduler = ASHAScheduler(max_t=config.TRAIN.EPOCHS, grace_period=10)
 
     # report once every 5 minutes
     reporter = tune.CLIReporter(max_report_frequency=300)
