@@ -12,9 +12,9 @@ from argparse import ArgumentParser
 from datetime import datetime
 
 import ray
-from autoimfusion.config.config import get_config
-from autoimfusion.train.exp_utils import run_config_job
-from autoimfusion.train.train_net import train_and_test_net
+from automergenet.config.config import get_config
+from automergenet.train.exp_utils import run_config_job
+from automergenet.train.train_net import train_and_test_net
 from dask import delayed
 from dask.distributed import Client
 from dask_cuda import LocalCUDACluster

@@ -3,10 +3,10 @@ Script to process methane data downloaded from
 ZENODO
 to get training dataset."""
 
-from autoimfusion.data.utils import (
+from automergenet.data.utils import (
     normalize_with_gap,
 )
-from autoimfusion.data.dataloaders import get_multimodal_dataloaders
+from automergenet.data.dataloaders import get_multimodal_dataloaders
 import numpy as np
 import os
 import pandas as pd
@@ -171,20 +171,20 @@ if __name__ == "__main__":
     parser.add_argument(
         "--source_dir",
         type=str,
-        default="/scratch/wasalaj/autoimfusion/data/methane_data/test_data_pipeline/netcdfs",
-        help="path to input netcdfs",
+        default="/data/methane_data/netcdfs",
+        help="path to input netcdfs downloaded from zenodo",
     )
     parser.add_argument(
         "--target_dir",
         type=str,
-        default="/scratch/wasalaj/autoimfusion/data/methane_data/test_data_pipeline/dataset",
-        help="path to save images",
+        default="/data/methane_data/dataset",
+        help="path to save images ready for training/evaluation",
     )
     parser.add_argument(
         "--annotations_file",
         type=str,
-        default="/scratch/wasalaj/autoimfusion/data/methane_data/multi_modal_data/annotations_manual_split.csv",
-        help="path to annotations file",
+        default="/data/methane_data/multi_modal_data/annotations_manual_split.csv",
+        help="path to annotations file providing information about the split",
     )
     args = parser.parse_args()
 

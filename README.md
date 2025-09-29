@@ -2,8 +2,8 @@
 
 This repository accompanies the paper AutoMergeNet: Reducing False Positives in Satellite Data Using Automated Image Data Fusion.
 
-> [!NOTE] 
-> This repository is under construction. All the necessary code is there but it may not yet run without error, as we had to remove a lot of diagnostic/extra logging/functionaly that is not relevant to the paper, we are working on that. 
+> [!WARNING] 
+> This repository is actively being cleaned up. All the necessary code is there but it may not yet run without error, as we had to remove irrelevant code used during development of the methods. We are working on that. 
 
 ## Contents
 
