@@ -321,7 +321,7 @@ if __name__ == "__main__":
             df_filtered.columns=["id"]
             df_filtered.set_index("id",inplace=True)
             
-            labels_path= "data/methane_data/multi_modal_data/annotations_split.csv" if "methane"in args.run_dir else "data/co/co_dataset/updated_annotations.csv"	
+            labels_path= "/data/methane_data/multi_modal_data/annotations_manual_split.csv" if "methane"in args.run_dir else "/data/co/co_dataset/updated_annotations.csv"	
             labels = pd.read_csv(labels_path,index_col=0)
             if "co" in args.run_dir:
                 # convert index column
