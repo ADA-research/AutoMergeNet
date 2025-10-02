@@ -12,11 +12,11 @@ class MultiModalData(Dataset):
 
     def __init__(
         self,
-        annotations_file: str = f"data/multi_modal_data/annotations_manual_split.csv",
+        annotations_file: str = f"../../data/annotations_manual_split.csv",
         uids=[],
         channels=[0,3,4,5,6,10,12,19,31,32,33],
         transform=None,
-        basedir="data/multi_modal_data/",
+        basedir="/data/multi_modal_data/",
         folder="images",
     ):
         """ 

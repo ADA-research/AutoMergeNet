@@ -3,17 +3,19 @@ Script to process methane data downloaded from
 ZENODO
 to get training dataset."""
 
+import os
+from argparse import ArgumentParser
+
+import numpy as np
+import pandas as pd
+import torch
+import xarray as xr
+from torchvision import transforms
+
+from automergenet.data.dataloaders import get_multimodal_dataloaders
 from automergenet.data.utils import (
     normalize_with_gap,
 )
-from automergenet.data.dataloaders import get_multimodal_dataloaders
-import numpy as np
-import os
-import pandas as pd
-import xarray as xr
-from argparse import ArgumentParser
-import torch
-from torchvision import transforms
 
 
 def get_arr(ds_slice):
@@ -183,7 +185,7 @@ if __name__ == "__main__":
     parser.add_argument(
         "--annotations_file",
         type=str,
-        default="/data/methane_data/multi_modal_data/annotations_manual_split.csv",
+        default="/../data/annotations_manual_split.csv",
         help="path to annotations file providing information about the split",
     )
     args = parser.parse_args()

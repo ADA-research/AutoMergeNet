@@ -21,8 +21,7 @@ from automergenet.model import (
 )
 from automergenet.model.resnet.BAnet.modules import BABasicBlock, BABottleneck
 from automergenet.model.resnet.utils import BasicBlock, Bottleneck
-from automergenet.train.utils import test, train
-from automergenet.train.weight_decay import set_wd_cvt
+from automergenet.train.utils import test, train,set_wd_cvt
 
 BLOCK_DICT = {
     "BasicBlock": BasicBlock,
