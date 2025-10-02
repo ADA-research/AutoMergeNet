@@ -12,9 +12,6 @@ from datetime import datetime
 from functools import lru_cache
 
 import ray
-from automergenet.config.config import get_config
-from automergenet.train.exp_utils import run_config_job
-from automergenet.train.train_net import train_and_test_net
 from dask import delayed
 from dask.distributed import Client
 from dask_cuda import LocalCUDACluster
@@ -23,7 +20,11 @@ from ray.tune.logger import CSVLoggerCallback
 from ray.tune.schedulers import HyperBandForBOHB
 from ray.tune.search.bohb import TuneBOHB
 
-from .search_spaces import get_configspace_full
+
+from automergenet.config.config import get_config
+from automergenet.train.exp_utils import run_config_job
+from automergenet.train.train_net import train_and_test_net
+from automergenet.train.search_spaces import get_configspace_full
 
 
 @lru_cache(maxsize=None)
