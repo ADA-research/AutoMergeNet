@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="description"
+        content="AutoMergeNet: AutoML-based M-Source Satellite Data Fusion Evaluated with Atmospheric Case Studies.">
+    <meta name="keywords" content="IEEE JSTARS, methane plume detection,carbon monoxide,atmospheric plumes,AutoML, Neural Architecture Search, Data fusion, GeoAI, ML4EO">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>IEEE JSTARS AutoMergeNet</title>
+
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-PYVRSFMDRL"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+
+        function gtag() {
+            dataLayer.push(arguments);
+        }
+
+        gtag('js', new Date());
+
+        gtag('config', 'G-PYVRSFMDRL');
+    </script>
+
+    <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
+
+    <link rel="stylesheet" href="./static/css/bulma.min.css">
+    <link rel="stylesheet" href="./static/css/bulma-carousel.min.css">
+    <link rel="stylesheet" href="./static/css/bulma-slider.min.css">
+    <link rel="stylesheet" href="./static/css/fontawesome.all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+    <link rel="stylesheet" href="./static/css/index.css">
+    <!-- <link rel="icon" href="./static/images/favicon.svg"> -->
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script defer src="./static/js/fontawesome.all.min.js"></script>
+    <script src="./static/js/bulma-carousel.min.js"></script>
+    <script src="./static/js/bulma-slider.min.js"></script>
+    <script src="./static/js/index.js"></script>
+</head>
+
+<body>
+
+    <nav class="navbar" role="navigation" aria-label="main navigation">
+        <div class="navbar-brand">
+            <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+            </a>
+        </div>
+        <div class="navbar-menu">
+            <div class="navbar-start" style="flex-grow: 1; justify-content: center;">
+                <a class="navbar-item" href="https://juliawasala.nl">
+                    <span class="icon">
+                        <i class="fas fa-home"></i>
+                    </span>
+                </a>
+
+                <div class="navbar-item has-dropdown is-hoverable">
+        <a class="navbar-link">
+          More Research
+        </a>
+        <div class="navbar-dropdown">
+          <a class="navbar-item" href="https://maclean-missing-pixels.github.io">
+            Representation bias in methane plume detection
+          </a>
+        </div>
+      </div>
+            </div>
+
+        </div>
+    </nav>
+
+
+    <section class="hero">
+        <div class="hero-body">
+            <div class="container is-max-desktop">
+                <div class="columns is-centered">
+                    <div class="column has-text-centered">
+                        <h1 class="title is-1 publication-title">AutoMergeNet: AutoML-based M-Source Satellite Data Fusion Evaluated with Atmospheric Case Studies.</h1>
+                        <div class="is-size-5 publication-authors">
+                            <span class="author-block">
+                                <a href="https://juliawasala.nl">Julia Wąsala</a><sup>1,2</sup>,</span>
+                            <span class="author-block">
+                                Joannes D. Maasakkers<sup>2</sup>,</span>
+                            <span class="author-block">
+                                Berend J. Schuit<sup>2,5</sup>,
+                            </span>
+                            <span class="author-block">
+                                Gijs Leguijt<sup>2,6</sup>,
+                            </span>
+                            <span class="author-block">
+                                Ilse Aben<sup>2</sup>,
+                            </span>
+                            <span class="author-block">
+                                Rochelle Schneider<sup>3</sup>,
+                            </span>
+                            <span class="author-block">
+                                Holger Hoos<sup>4</sup>,
+                            </span>
+                            <span class="author-block">
+                                Mitra Baratchi<sup>1</sup>,
+                            </span>
+                        </div>
+
+                        <div class="is-size-5 publication-authors">
+                            <span class="author-block"><sup>1</sup>Leiden Institute of Advanced Computer Science
+                                (LIACS),</span>
+                            <span class="author-block"><sup>2</sup>SRON Space Research Organisation Netherlands,</span>
+                            <span class="author-block"><sup>3</sup>Phi-lab, ESA-ESRIN,</span>
+                            <span class="author-block"><sup>4</sup>Chair of AI Methodology, RWTH Aachen</span>
+                            <span class="author-block"><sup>5</sup>GHGSat Inc.</span>
+                            <span class="author-block"><sup>5</sup>Department of
+                            Climate, Air and Sustainability at the Netherlands Organisation for Applied
+                            Scientific Research, TNO</span>
+                        </div>
+
+
+                        <div class="column has-text-centered">
+                            <div class="publication-links">
+                                <!-- PDF Link. -->
+                                <span class="link-block">
+                <a href="https://ieeexplore.ieee.org/document/11202688"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="fas fa-file-pdf"></i>
+                  </span>
+                  <span>Paper</span>
+                </a>
+                                </span>
+                                <!-- <span class="link-block">
+                <a href="https://arxiv.org/abs/2011.12948"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="ai ai-arxiv"></i>
+                  </span>
+                  <span>arXiv</span>
+                </a>
+              </span> -->
+                                <!-- Video Link. -->
+                                <!-- Code Link. -->
+                                <span class="link-block">
+                                    <a href="https://github.com/ADA-research/AutoMergeNet"
+                                        class="external-link button is-normal is-rounded is-dark">
+                                        <span class="icon">
+                                            <i class="fab fa-github"></i>
+                                        </span>
+                                        <span>Code</span>
+                                    </a>
+
+                                    <span class="link-block">
+                                        <a href="https://zenodo.org/records/13903869"
+                                            class="external-link button is-normal is-rounded is-dark">
+                                            <span class="icon">
+                                                <i class="far fa-images"></i>
+                                            </span>
+                                            <span>Methane Data</span>
+                                        </a>
+                                    <span class="link-block">
+                                        <a href="https://zenodo.org/records/17226619" class="external-link button is-normal is-rounded is-dark">
+                                            <span class="icon">
+                                                <i class="far fa-images"></i>
+                                            </span>
+                                            <span>CO Data</span>
+                                        </a>
+                                </span>
+
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="hero teaser">
+        <div class="container is-max-desktop">
+            <div class="hero-body">
+                <img src="./static/images/intro_fig_artefact.png" class="interpolation-image" alt="Problem statement img." />
+                <h2 class="subtitle has-text-centered">
+                    Accepted at IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing.
+                </h2>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="section">
+        <div class="container is-max-desktop">
+            <!-- Abstract. -->
+            <div class="columns is-centered has-text-centered">
+                <div class="column is-four-fifths">
+                    <h2 class="title is-3">Abstract</h2>
+                    <div class="content has-text-justified">
+                        <p>
+                            Accurate detection of anomalous phenomena in satellite data often requires data layers containing complementary
+                            information (e.g., data from different sensors, auxiliary features such as land cover maps, and metadata regarding data
+                            quality).
+                            However, existing highly specialised approaches to fuse multiple data layers cannot be transferred to other related
+                            problems, as they rely on expert-selected features and manual pipeline design.
+                            In this work, we propose AutoMergeNet,
+                            a framework for satellite image data fusion
+                            based on Neural Architecture Search (NAS).
+                            AutoMergeNet generates neural networks that fuse any number of raster data layers.
+                            Consequently, it can address different classification problems based on satellite images without manual pipeline design.
+                            We designed the search space of AutoMergeNet by identifying relevant design choices from the image classification and
+                            data fusion literature.
+                            AutoMergeNet automatically transforms image classification networks into multi-branch networks by optimising critical
+                            architectural and training hyperparameters.
+                            Since the high dimensionality of multimodal image data poses a challenge for data fusion problems with limited labels,
+                            we use an auxiliary unimodal classifier combined with AutoMergeNet.
+                            We evaluate AutoMergeNet on a methane plume detection dataset from the literature and our newly created carbon monoxide
+                            plume detection dataset.
+                            AutoMergeNet performs strongly and consistently on these two multimodal classification problems, outperforming six
+                            baseline methods selected from state-of-the-art image classification approaches.
+                            Finally, we demonstrate the usability of our framework with a realistic methane plume detection use case, which shows
+                            that AutoMergeNet can be used as a highly specialised, state-of-the-art approach.
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <!--/ Abstract. -->
+
+        </div>
+    </section>
+
+
+    <section class="section" id="BibTeX">
+        <div class="container is-max-desktop content">
+            <h2 class="title">BibTeX</h2>
+            <pre><code>@ARTICLE{wasala_2025,
+            author={W{\k a}sala, Julia and Maasakkers, Joannes D. and Schuit, Berend J. and Leguijt, Gijs and Aben, Ilse and
+            Schneider, Rochelle and Hoos, Holger and Baratchi, Mitra},
+            journal={IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing},
+            title={{{AutoMergeNet}}: {{AutoML}}-based{{ M-Source Satellite Data Fusion Evaluated}} with {{Atmospheric Case
+            Studies}}},
+            year={2025},
+            volume={},
+            number={},
+            doi={10.1109/JSTARS.2025.3621068}}</code></pre>
+        </div>
+    </section>
+
+
+    <footer class="footer">
+        <div class="container">
+            <div class="content has-text-centered">
+                <!-- <a class="icon-link"
+         href="./static/videos/nerfies_paper.pdf">
+        <i class="fas fa-file-pdf"></i>
+      </a> -->
+                <a class="icon-link" href="https://github.com/JuliaWasala" class="external-link" disabled>
+                    <i class="fab fa-github"></i>
+                </a>
+            </div>
+            <div class="columns is-centered">
+                <div class="column is-8">
+                    <div class="content">
+                        <p>
+                            This website is licensed under a <a rel="license"
+                                href="http://creativecommons.org/licenses/by-sa/4.0/">Creative
+                                Commons Attribution-ShareAlike 4.0 International License</a>.
+                        </p>
+                        <p>
+                            This is borrowed from the <a href="https://github.com/nerfies/nerfies.github.io">source
+                                code</a> of the
+                            Nerfies website.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
