@@ -39,3 +39,8 @@ The paths to the datasets are optional arguments in the Dataset class definition
 5. Update the paths to datasets in the Dataset class definitions (`multi_modal_data.py` and `co_data.py`)
 5. Update save paths in the configuration files
 6. Run the experiments using the scripts in the `scripts` folder
+
+# Credit
+Please cite the following paper if you use this code:
+
+> J. Wąsala et al., "AutoMergeNet: AutoML-based M-Source Satellite Data Fusion Evaluated with Atmospheric Case Studies," in IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing, doi: 10.1109/JSTARS.2025.3621068.

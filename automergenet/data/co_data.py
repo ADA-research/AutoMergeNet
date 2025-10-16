@@ -40,7 +40,6 @@ class COPlumesData(Dataset):
                 raise ValueError(f"channels must be a list or int or None, got {channels}")
             self.channels = [channels]
         
-
     def __len__(self):
         return len(self.img_labels)
 

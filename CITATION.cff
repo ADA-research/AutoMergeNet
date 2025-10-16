@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+  - family-names: "Wąsala"
+    given-names: "Julia"
+    orcid: "https://orcid.org/0000-0002-6352-8625"
+title: "AutoMergeNet: AutoML-based M-Source Satellite Data Fusion Evaluated with Atmospheric Case Studies"
+version: 1.0.0
+date-released: 2025-10-14
+url: "https://github.com/ADA-research/AutoMergeNet"
+preferred-citation:
+  type: article
+  authors:
+  - family-names: "Wąsala"
+    given-names: "Julia"
+    orcid: "https://orcid.org/0000-0002-6352-8625"
+  - family-names: "Maasakkers"
+    given-names: "Joannes D."
+    orcid: "https://orcid.org/0000-0001-8118-0311"
+  - family-names: "Schuit"
+    given-names: "Berend J."
+    orcid: "https://orcid.org/0000-0003-1768-3592"
+  - family-names: "Leguijt"
+    given-names: "Gijs"
+  - family-names: "Aben"
+    given-names: "Ilse"
+    orcid: "https://orcid.org/0000-0003-2198-0768"
+  - family-names: "Schneider"
+    given-names: "Rochelle"
+    orcid: "https://orcid.org/0000-0002-2905-0154"
+  - family-names: "Hoos"
+    given-names: "Holger H."
+    orcid: "https://orcid.org/0000-0003-0629-0099"
+  - family-names: "Baratchi"
+    given-names: "Mitra"
+    orcid: "https://orcid.org/0000-0002-1279-9310"
+  journal: "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing"
+  month: 10
+  start: 1 # First page number
+  end: 14 # Last page number
+  title: "AutoMergeNet: AutoML-based M-Source Satellite Data Fusion Evaluated with Atmospheric Case Studies"
+  year: 2025
+  doi: "10.1109/JSTARS.2025.3621068"
